@@ -1,0 +1,92 @@
+Image_name,name_manual,phone_manual,name_premium,phone_premium,name_processed_premium,phone_processed_premium,name_qwen,phone_qwen,name_qwen_accurate,phone_qwen_accurate,name_qwen_confidence_score,phone_qwen_confidence_score,Comments
+,,,,,,,,,,,,,
+IMG-20260218-WA0000,Bine Yadav,91319007071,Bine Yadav,9137900707,Bine yadu,9131900707,Bine Yadd,91319007071,no,yes,0.7,0.9,
+IMG-20260218-WA0001,संजना कुमारी,7294915937,संजना कुमारी,7294915937,संजना कुमारी,7294915937,श्रीमती सुमना,7294915937,no,yes,0.8,0.9,
+IMG-20260218-WA0002,Hardik Jaiswar,740033970,Hardik Jaiswar,7400359701,Hardik Jaiswar,7400119711,Hardik Jaiswar,74001978,yes,no,0.9,0.7,Almost invisible image
+IMG-20260218-WA0003,Sanskar Lad,9773601545,Sanskar Lad,9773601546,Sanskar Lad,9773601548,Sanskar Lad,9773601548,yes,no,0.7,0.75,Bad Handwriting
+IMG-20260218-WA0004,Rabina Kaumari,7738856371,Rabina kaumari,7738856377,Rabina Kaumari,7738856377,Rabina kaumazi,773895637,no,no,0.8,0.8,Bad Handwriting
+IMG-20260218-WA0005,Shourya Goutam Aanand,"9152504811
+9082384664",Shourya Goutam Aanand,"9152504811
+9082384664",Shourya Goutam Aanand,"9152504811
+9082384664",Shouya Goutam Aanand,"9152504811
+9082384664",no,yes,0.7,0.5,
+IMG-20260218-WA0006,Shreyas Sachin Sharma,9769788243,Shreyas Sachin Sharma,9976978943,Shreyas sachin sharma,9976978824,Shreyas Sachin Sharma,9769789243,yes,no,0.7,0.75,Handwriting
+IMG-20260218-WA0007,Sony,6309952117,Sony,6309952117,Sany,6309952117,sany,6309452117,no,no,0.7,0.75,9 and 8 confusion
+IMG-20260218-WA0008,Aarushi Gond,9335010688,Aaryshi Gond,9325010688,Aaryshi Gond,9325010688,Aayushi Gond,9335010688,no,yes,0.8,0.9,
+IMG-20260218-WA0009,Pranali,90044032150,Pranali,90044032150,Pranali Mukund Shinde,9004403215,Prenali Mukund Shinde,90044032150,no,yes,0.8,0.5,Second Line Missed (number spread across 2 lines)
+IMG-20260218-WA0010,Neelay ban,9594936529,neelay ban,9594936529,Neelay ban,9594936529,Veelay. Van,9594936529,no,yes,0.8,0.9,
+IMG-20260218-WA0011,Aaradhya,9322878512,Aaradhya,9322878512,Aaradhya,9322878512,Asmadhya,9323878512,no,no,0.7,0.75,2 and 3 confusion
+IMG-20260218-WA0012,Ainul ,9933870171,Ainul,9933220071,Ainul,7718018181,Ainul,9993380874,yes,no,0.95,0.95,terrible quality of handwriting
+IMG-20260218-WA0013,अंश चौहान,9118374952,अंश चौहान,9118374952,अंश चौहान,9118374952,अंशु चौधरी,918379952,no,no,0.8,0.7,
+IMG-20260218-WA0014,Aditi Shah,9867958553,Aditi shah,9867258553,Aditi Shah,9867158551,Aditi Shan,9864958553,no,no,0.9,0.75,bad handwriting
+IMG-20260218-WA0015,Noor Nawaz Shairkh,990433219,Noor Nawaz Shaikh,9904332101,Noor Nawaz Shaikh,990433210,Mood Nawaz Shaikh,990483210,no,no,0.8,0.8,bad handwriting
+IMG-20260218-WA0016,sonu kamer santosh mukhiyee,9981633162,sonu kumar santosh mukhiya,9981083162,Sonu Kumar Santosh mukhiya,9981083162,Sond Kamer Sankhsh Mukhyee,9981683162,no,no,0.6,0.9,Bad Handwriting
+IMG-20260218-WA0017,Sakshi,7708341993,Sakshi,7709341993,Sakshi,7708341843,Sakshp,7799341993,no,no,0.7,0.75,Bad Handwriting
+IMG-20260218-WA0018,Pari Sahani,9582557212,Pari Sahani,9582557212,Pari Sahani,9582557212,Pari Sabani,9582557212,no,yes,0.9,0.9,
+IMG-20260218-WA0019,Ganshe gudda god,8291700355,Ganshe Gudda God,8291700355,Ganshe gudda god,8291700355,Gianshe gudda god,8291700355,no,yes,0.7,0.9,
+IMG-20260218-WA0020,Danish Khan,8468224602,Danish Khan,8468224602,Danish Khan,8468224602,Danish Khan,8468224602,yes,yes,0.7,0.75,
+IMG-20260218-WA0021,Fatima jipenerou,7021964924,Fatima Virparia,7021964924,Fatima Munawar,7021964924,Fotima Vipherose,7021964924,no,yes,0.7,0.9,
+IMG-20260218-WA0022,Alin Tabraj Shaikh,9326357072,Alin Tabraj shaikh,9326351072,Alin Tabraj Shaikh,9326357072,Alin Tabraj Shaikh,91326357972,yes,no,0.7,0.35,11 digit - 1 wrongly added after 9
+IMG-20260218-WA0023,harshada mahesh Rane,8268363610,harshada mahesh Rane,82688263610,harshada mahesh Rane,8268963610,hareshada mahesh rane,8888268963610,no,no,0.7,0.5,Bad Handwriting
+IMG-20260218-WA0024,Aaradhya Gupta,8928449580,Aaradhya Gupta,8928449580,Aaradhya Gupta,8928449580,Aamadhyaa Gupta,8928449580,no,yes,0.8,0.9,
+IMG-20260218-WA0025,Arnav Singh,7208760199,Arnav Singh,7208760199,Arnav Singh,7208760199,Arnav Singh,7208760199,yes,yes,0.7,0.35,
+IMG-20260218-WA0026,Saad Abdul Rahim Shaikh,8874033940,Saad Abdul Rahim Shaikh,8879033910,Saad Abdul rahim Shaikh,8879033910,saad Abdul rahim Shaikh,8879033910,yes,no,0.7,0.9,Bad Handwriting
+IMG-20260218-WA0027,Sara,8691991816,Kartik Sarel,8691941816,Kartik Sarei,8691991816,Kartik Sane,8691991816,no,yes,0.8,0.9,
+IMG-20260218-WA0028,Shine,9326061304,SHINE,8526061304,SHINE,8926065304,Shine,9526061304,yes,no,0.9,0.9,Letters written as alphabets
+IMG-20260218-WA0029,Nazma Khatuna,6391395738,Nazma Khatunu,6391395728,Nazma Khatunu,6391395728,Nozma Khaituny,6391395728,no,no,0.8,0.9,
+IMG-20260218-WA0030,Aditya जय प्रकाश गौड,9004061864,Aditya जय प्रकाश गौड़,9004061864,Aditya जय प्रकाश गौंड,9004061864,Aditca अजय प्रकाश गांधी,9004061864,no,yes,0.7,0.9,
+IMG-20260218-WA0031,Nikhil,8356036320,NIKHL,8286253210,Nikhil,8290263210,nikhi,834086326,no,no,0.7,0.75,Bad Handwriting
+IMG-20260218-WA0032,Khushi Abhishek Rathod,9987583406,Khushi Abhishek Rathod,9987583416,Khushi Abhishek Rathod,9387583486,Khushi Abhishek Rathod,998758346,yes,no,0.9,0.9,2 lines confusion
+IMG-20260218-WA0033,Kuldeep Ganesh Salvi,9702503498,KULdeep Ganesh Salvi,9702523498,KULDeep Ganesh Salvi,9702523498,Kuldeep Gagheesh Sajri,9703503498,no,no,0.7,0.9,confusion between 2 and 3
+IMG-20260218-WA0034,VEENA G KAMAT,9372104489,VEENA G. KAMAT,9372104489,VEENA G. KAMAT,9372104489,VRENA G. KAMAT,9372104489,no,yes,0.8,0.9,
+IMG-20260218-WA0035,Neel Mangesh Hange,9845770402,Neel Mangesh Hande,984577042,Neel Mangesh Hande,984577042,Neel Mangesh Hande,9845770462,no,no,0.9,0.75,Bad Handwriting
+IMG-20260218-WA0036,Aaradhya Sachin Sakpal,9224841118,Aaradhya Sachin Sankpal,9224841118,Aaradhya Sachin Sankpal,9224841188,Aaradhya Sachin Sankpal,922484116,no,no,0.8,0.8,Missed 1 digit at 2nd last place
+IMG-20260218-WA0037,Aarushi Kamlesh ratorlsh,9.18E+11,Arushi KAMLESH RATORLSM,91828654638,Arushi KAMLESH RATOLSM,91828654438,Aarush Kamlesh Ratorlsh,91828654638,no,no,0.7,0.9,Bad Handwriting
+IMG-20260218-WA0038,Rakesh Sings,892814291,Rakesh Singh,892814291,Rakesh Singh,892814291,Rakesh Sings,892814291,yes,yes,0.8,0.9,
+IMG-20260218-WA0039,Ronak Ranjit Saur,9702762078,Ronak Ranjit Sau,9702762078,Ronak Ranjit Saus,9702762078,Ronak - Ranjit - Saws,9702762078,no,yes,0.7,0.9,
+IMG-20260218-WA0040,Mohd Faizan Mujeeb khan,9869048248,Mohd Faizan Mujeeb Khan,9869948248,Mohd Faizan Mujeeb Khan,9869948248,Mohd Faizan Mujeeb Khan,9863448248,yes,no,0.7,0.75,"Overwriting, bad handwriting"
+IMG-20260218-WA0041,Devika Santosh Mhaske,9004205225,Devika Santosh Mhaske,9004205228,Devika Santosh mhasle,9004205225,Devira Santos Mhasle,9004205225,no,yes,0.8,0.9,
+IMG-20260218-WA0042,Nidhi Santosh Kamble,9594407182,Nidhi Santosh Kamble,8594107182,Nidhi Santosh Kamble,85941107192,Nichhi Santosh Kamble,8594107192,no,no,0.8,0.9,"picture quality, hand writing"
+IMG-20260218-WA0043,Swara Mohan Satpute,9324306511,Swara Mohan Satpute,9324306511,Swara Mohan Satpute,9324306511,Swara Mohan Satpute,9324306511,yes,yes,0.7,0.75,
+IMG-20260218-WA0044,Noorin,998783435,Anam Noorin,9987832435,Amna Noorin,9987834735,Aamna Noorin,9987837435,no,no,0.8,0.9,"Confusion between 4 and 1, bad handwriting"
+IMG-20260218-WA0045,Roop Mohan Satpute,9324306511,Roop Mohan Satpute,9324306511,Roop Mohan Satpute,9324306311,Roop Mohan Satpute,9324306511,yes,yes,0.8,0.9,
+IMG-20260218-WA0046,Saniya Kiran Giri,"9137291218
+81046110627",Soniya Kiran Giri,"9137291218
+8104610627",Somiya Kiran Giri,"9137291218
+81046110627",Sonija Kiran Chix,"9137291218
+81046110627",no,yes,0.7,0.5,
+IMG-20260218-WA0047,Pranvi,8652061433,Pranvi,8652061433,Pranvi,8652061433,Poo Pranvi,8652061433,no,yes,0.7,0.9,
+IMG-20260218-WA0048,Sushila Joshi,9819111372,Sushila Joshi,9819111372,Sushila Joshi,9819111372,Sushila Joshi,9819111372,yes,yes,0.7,0.75,
+IMG-20260218-WA0049,Vishwakarma Aaradhya Arun Kumar,8356068037,Vishwakarma Aaradhya Arun Kumar,8356068037,Vishwakarma Aaradhya Arun Kumar,8356068037,Vishwakarma Karadhye Arun Kumar,"8356068037
+400-059",no,no,0.7,0.5,
+IMG-20260218-WA0050,Rabiya Khatoon karamatulla khan,8800310211,Rabiya Khatoon keramatulla Khan,8800316218,Rabiya Khatoon keramatulla Khan,8800316218,Rabiya Khatoon Karamatulla Khan,8800316218,yes,no,0.8,0.8,02 converted to 6 - 1 digit missing
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+SUMMARY,,,,,,,,,,,,,
+Total images processed,51,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Name matches (case-insensitive),34,,,,,,,,,,,,
+Name mismatches,17,,,,,,,,,,,,
+Name accuracy %,66.70%,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Phone matches,23,,,,,,,,,,,,
+Phone mismatches,28,,,,,,,,,,,,
+Phone accuracy %,45.10%,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Name mismatched images,"IMG-20260218-WA0008, IMG-20260218-WA0015, IMG-20260218-WA0016, IMG-20260218-WA0021, IMG-20260218-WA0027, IMG-20260218-WA0029, IMG-20260218-WA0030, IMG-20260218-WA0031, IMG-20260218-WA0034, IMG-20260218-WA0035, IMG-20260218-WA0036, IMG-20260218-WA0037, IMG-20260218-WA0038, IMG-20260218-WA0039, IMG-20260218-WA0044, IMG-20260218-WA0046, IMG-20260218-WA0050",,,,,,,,,,,,
+Phone mismatched images,"IMG-20260218-WA0000, IMG-20260218-WA0002, IMG-20260218-WA0003, IMG-20260218-WA0004, IMG-20260218-WA0006, IMG-20260218-WA0008, IMG-20260218-WA0012, IMG-20260218-WA0014, IMG-20260218-WA0015, IMG-20260218-WA0016, IMG-20260218-WA0017, IMG-20260218-WA0022, IMG-20260218-WA0023, IMG-20260218-WA0026, IMG-20260218-WA0027, IMG-20260218-WA0028, IMG-20260218-WA0029, IMG-20260218-WA0031, IMG-20260218-WA0032, IMG-20260218-WA0033, IMG-20260218-WA0035, IMG-20260218-WA0037, IMG-20260218-WA0040, IMG-20260218-WA0041, IMG-20260218-WA0042, IMG-20260218-WA0044, IMG-20260218-WA0046, IMG-20260218-WA0050",,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+SUMMARY - PROCESSED IMAGES (no crop),,,,,,,,,,,,,
+Total images processed,51,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Name matches (case-insensitive),31,,,,,,,,,,,,
+Name mismatches,20,,,,,,,,,,,,
+Name accuracy %,60.80%,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Phone matches,24,,,,,,,,,,,,
+Phone mismatches,27,,,,,,,,,,,,
+Phone accuracy %,47.10%,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Name mismatched images,"IMG-20260218-WA0000, IMG-20260218-WA0007, IMG-20260218-WA0008, IMG-20260218-WA0009, IMG-20260218-WA0015, IMG-20260218-WA0016, IMG-20260218-WA0021, IMG-20260218-WA0027, IMG-20260218-WA0029, IMG-20260218-WA0030, IMG-20260218-WA0034, IMG-20260218-WA0035, IMG-20260218-WA0036, IMG-20260218-WA0037, IMG-20260218-WA0038, IMG-20260218-WA0039, IMG-20260218-WA0041, IMG-20260218-WA0044, IMG-20260218-WA0046, IMG-20260218-WA0050",,,,,,,,,,,,
+Phone mismatched images,"IMG-20260218-WA0000, IMG-20260218-WA0002, IMG-20260218-WA0003, IMG-20260218-WA0004, IMG-20260218-WA0006, IMG-20260218-WA0008, IMG-20260218-WA0009, IMG-20260218-WA0012, IMG-20260218-WA0014, IMG-20260218-WA0015, IMG-20260218-WA0016, IMG-20260218-WA0017, IMG-20260218-WA0023, IMG-20260218-WA0026, IMG-20260218-WA0028, IMG-20260218-WA0029, IMG-20260218-WA0031, IMG-20260218-WA0032, IMG-20260218-WA0033, IMG-20260218-WA0035, IMG-20260218-WA0036, IMG-20260218-WA0037, IMG-20260218-WA0040, IMG-20260218-WA0042, IMG-20260218-WA0044, IMG-20260218-WA0045, IMG-20260218-WA0050",,,,,,,,,,,,
